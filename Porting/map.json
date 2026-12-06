@@ -24,7 +24,8 @@
       "Sources/SwiftAIFal/FalAudioModels.swift",
       "Sources/SwiftAIFal/FalMediaModels.swift",
       "Sources/SwiftAIFal/FalProvider.swift",
-      "Sources/SwiftAIFal/ImageInputCapabilities.swift"
+      "Sources/SwiftAIFal/ImageInputCapabilities.swift",
+      "Sources/SwiftAIFal/PublishedModelCapabilities.swift"
     ],
     "tests": [
       "Tests/SwiftAIFalTests/FalMediaProviderTests.swift",

@@ -1,38 +1,38 @@
 {
   "schemaVersion": 1,
   "package": "swift-ai-fal",
-  "version": "1.2.2",
-  "releaseID": "weekly-upstream-20261129",
+  "version": "1.3.0",
+  "releaseID": "weekly-upstream-20261206",
   "source": {
-    "commit": "7f1e3b6e828e63edba852168f3fbc7c2152de2ef",
-    "baseCommit": "7f1e3b6e828e63edba852168f3fbc7c2152de2ef",
+    "commit": "dc8154cc9d43964f83fbcb91c9378b3be992c0f9",
+    "baseCommit": "dc8154cc9d43964f83fbcb91c9378b3be992c0f9",
     "workingTree": false,
-    "inputsSHA256": "7b87daacc31cbe46864627971576e9bbc663756ee41617776d89e8f269e36151"
+    "inputsSHA256": "88a3578f186faee06c0e0a35568011f2f5dc3dace80922669b8772a51934a37a"
   },
   "dependencies": [
     {
       "package": "swift-ai-core",
-      "from": "1.2.0"
+      "from": "1.9.0"
     }
   ],
   "changes": [
     {
-      "id": "weekly-upstream-20261129",
-      "notes": "Refresh the native request identity. Published runtime bundle differences are limited to the version stamp and package metadata. Declarations and exact test snapshots are unchanged. Reviewed npm @ai-sdk/fal 3.0.86 to 3.0.88. Offline validation passed with 56 owning packages, 3839 reported owning tests, 1761 compatibility tests and 55 tooling tests. The source audit records matching-release changes and retained coverage gaps. Paid provider calls were skipped.",
-      "compatibility": "Source-compatible request identity refresh."
+      "id": "weekly-upstream-20261206",
+      "notes": "Expose the published model capability lookup and align the native npm request identity. Upstream evidence reviewed against @ai-sdk/fal 3.0.91.",
+      "compatibility": "Additive Swift interfaces and model capabilities with a compatible dependency range. Minimums increase for swift-ai-core 1.2.0 to 1.9.0."
     }
   ],
   "canonicalDirectory": "Packages/swift-ai-fal",
   "upstream": [
     {
       "name": "@ai-sdk/fal",
-      "reviewedVersion": "3.0.88",
+      "reviewedVersion": "3.0.91",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.fal`, `FalMediaProviderTests.swift`, `FalProviderTests.swift`; 2026-11-29 delta: Docs/Archive/WeeklyUpstreamAudit20261129.json",
+      "evidence": "`AIProviders.fal`, `FalMediaProviderTests.swift`, `FalProviderTests.swift`; 2026-12-06 delta: Docs/Archive/WeeklyUpstreamAudit20261206.json",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-ljej1CRTF+/z+B7NkrSpjou+I0Zqu4ZY7VLtjbbUzNrKDNRzeROnfdoyVYNvB0w+5Ne30/5t5f9aU3HPqUyQ0g==",
-      "sourceRef": "npm:@ai-sdk/fal@3.0.88",
-      "testRef": "0411a13df36b20bf6c67c82c1056e99d0e48257b",
+      "archiveIntegrity": "sha512-5nMH+Yryx10WhA8w3l7LYWwkFSOkqFoq6P1/6cxzEnoOdoLZlwv7XyJ/GwhA7qjKiJi9ZxOvmF799AYBP/iFMw==",
+      "sourceRef": "npm:@ai-sdk/fal@3.0.91",
+      "testRef": "e09573d2b8cf418dc03fe5f2a70ee4278ab2a864",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "ImageModelV4",
@@ -41,7 +41,7 @@
         "TranscriptionModelV4",
         "VideoModelV4"
       ],
-      "contractReview": "2026-11-29 examined published source, wire and declaration changes against the exact release test files. See Docs/Archive/WeeklyUpstreamAudit20261129.json for translated cases, unchanged coverage and limits."
+      "contractReview": "Reviewed the published archive and the matching-release behavior delta. The referenced audit records current translations and retained historical coverage limits."
     }
   ],
   "note": "Independent port. Imported test refs and contract review gaps retain their original status; export is not new upstream parity proof.",
@@ -60,7 +60,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-fal/Porting/map.json",
-      "sha256": "2a55f5dc3ec549f5805af9ad736ad5d1c758c422593d7e3666674c021c02b44f"
+      "sha256": "5a92224e7ddf4a14a9a03ff9a0b76261354f193eb9b3fdd3507142d2d5640b0c"
     },
     {
       "canonicalPath": "Packages/swift-ai-fal/README.md",
@@ -76,15 +76,19 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-fal/Sources/SwiftAIFal/FalProvider.swift",
-      "sha256": "d63f7aa91bc567830a6d58b4d0318b4ef28f090dbcffdb215aa83c19d7196ec2"
+      "sha256": "09e002e86b1f9c2956c9e1508190520d5d1d640f19873f477302e12215d03c11"
     },
     {
       "canonicalPath": "Packages/swift-ai-fal/Sources/SwiftAIFal/ImageInputCapabilities.swift",
       "sha256": "de840ecf45a8fb431c5cc7a408b8a66db402aea5a0d6f08001d4548b6df357c1"
     },
     {
+      "canonicalPath": "Packages/swift-ai-fal/Sources/SwiftAIFal/PublishedModelCapabilities.swift",
+      "sha256": "b1da7e0ef9112e349c85290bb09a587e558b8020d341719c473dd9a9ccc7f781"
+    },
+    {
       "canonicalPath": "Packages/swift-ai-fal/Tests/SwiftAIFalTests/FalMediaProviderTests.swift",
-      "sha256": "9cc83b18649cd9c9db991c76e2b2c646ffc3f9f4bc8709c1a44d10c729e02c77"
+      "sha256": "ac879878e31a8144fd72aae5daab05130b49799ad64f73eb3ee7055580ff131d"
     },
     {
       "canonicalPath": "Packages/swift-ai-fal/Tests/SwiftAIFalTests/FalProviderTests.swift",
