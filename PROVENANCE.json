@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "package": "swift-ai-fal",
-  "version": "1.3.0",
-  "releaseID": "weekly-upstream-20261206",
+  "version": "1.3.1",
+  "releaseID": "weekly-upstream-20261213",
   "source": {
-    "commit": "dc8154cc9d43964f83fbcb91c9378b3be992c0f9",
-    "baseCommit": "dc8154cc9d43964f83fbcb91c9378b3be992c0f9",
+    "commit": "3952c6803df060bf4bbf729b0908717f1228a11b",
+    "baseCommit": "3952c6803df060bf4bbf729b0908717f1228a11b",
     "workingTree": false,
-    "inputsSHA256": "88a3578f186faee06c0e0a35568011f2f5dc3dace80922669b8772a51934a37a"
+    "inputsSHA256": "f7b6b85f01b82b790b836c46ecfdfcb546ac740f0ac3cef007baba4143dfd606"
   },
   "dependencies": [
     {
@@ -17,22 +17,22 @@
   ],
   "changes": [
     {
-      "id": "weekly-upstream-20261206",
-      "notes": "Expose the published model capability lookup and align the native npm request identity. Upstream evidence reviewed against @ai-sdk/fal 3.0.91.",
-      "compatibility": "Additive Swift interfaces and model capabilities with a compatible dependency range. Minimums increase for swift-ai-core 1.2.0 to 1.9.0."
+      "id": "weekly-upstream-20261213",
+      "notes": "Refresh the @ai-sdk/fal request identity to 3.0.95.",
+      "compatibility": "The version in the provider User-Agent changes. The request body and public API are unchanged."
     }
   ],
   "canonicalDirectory": "Packages/swift-ai-fal",
   "upstream": [
     {
       "name": "@ai-sdk/fal",
-      "reviewedVersion": "3.0.91",
+      "reviewedVersion": "3.0.95",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.fal`, `FalMediaProviderTests.swift`, `FalProviderTests.swift`; 2026-12-06 delta: Docs/Archive/WeeklyUpstreamAudit20261206.json",
+      "evidence": "`AIProviders.fal`, `FalMediaProviderTests.swift`, `FalProviderTests.swift`; 2026-12-13 delta: Docs/Archive/WeeklyUpstreamAudit20261213.json",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-5nMH+Yryx10WhA8w3l7LYWwkFSOkqFoq6P1/6cxzEnoOdoLZlwv7XyJ/GwhA7qjKiJi9ZxOvmF799AYBP/iFMw==",
-      "sourceRef": "npm:@ai-sdk/fal@3.0.91",
-      "testRef": "e09573d2b8cf418dc03fe5f2a70ee4278ab2a864",
+      "archiveIntegrity": "sha512-sdBQCe9lwqBd5t0J2z+h1zc5ZDIGlm7fJRR00PHgs2KcoQbk/e90rV2MDlRt/TOAEq79QQE1zzgoP5S+7iDBtg==",
+      "sourceRef": "npm:@ai-sdk/fal@3.0.95",
+      "testRef": "2c6308e770ace7cbce9d83e953e123571b5119ba",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "ImageModelV4",
@@ -41,7 +41,7 @@
         "TranscriptionModelV4",
         "VideoModelV4"
       ],
-      "contractReview": "Reviewed the published archive and the matching-release behavior delta. The referenced audit records current translations and retained historical coverage limits."
+      "contractReview": "Published JavaScript is identical after normalizing the package version. Refresh the @ai-sdk/fal request identity to 3.0.95."
     }
   ],
   "note": "Independent port. Imported test refs and contract review gaps retain their original status; export is not new upstream parity proof.",
@@ -76,7 +76,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-fal/Sources/SwiftAIFal/FalProvider.swift",
-      "sha256": "09e002e86b1f9c2956c9e1508190520d5d1d640f19873f477302e12215d03c11"
+      "sha256": "5cbcb19227ce1682308a8f5cd4c227e9d41f6fafbcdde07057ff0436d43bfbc1"
     },
     {
       "canonicalPath": "Packages/swift-ai-fal/Sources/SwiftAIFal/ImageInputCapabilities.swift",
@@ -84,11 +84,11 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-fal/Sources/SwiftAIFal/PublishedModelCapabilities.swift",
-      "sha256": "b1da7e0ef9112e349c85290bb09a587e558b8020d341719c473dd9a9ccc7f781"
+      "sha256": "ec29f50e1b81448269994ec6289e5cd3ddae1085bac569142406521e943751c4"
     },
     {
       "canonicalPath": "Packages/swift-ai-fal/Tests/SwiftAIFalTests/FalMediaProviderTests.swift",
-      "sha256": "ac879878e31a8144fd72aae5daab05130b49799ad64f73eb3ee7055580ff131d"
+      "sha256": "376c021f24a35434875fe9594e15ff1d789887d8eb3f7a4ac8fb89f62e919202"
     },
     {
       "canonicalPath": "Packages/swift-ai-fal/Tests/SwiftAIFalTests/FalProviderTests.swift",
