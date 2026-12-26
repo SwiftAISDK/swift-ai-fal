@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.3.1
+## 1.3.2
 
-- Refresh the @ai-sdk/fal request identity to 3.0.95.
-  Compatibility: The version in the provider User-Agent changes. The request body and public API are unchanged.
+- Preserve non-JSON queue error messages.
+  Compatibility: Empty error bodies use HTTP status text. Requires SwiftAI core 2.0.0.

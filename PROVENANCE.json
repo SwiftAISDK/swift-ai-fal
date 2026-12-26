@@ -1,38 +1,38 @@
 {
   "schemaVersion": 1,
   "package": "swift-ai-fal",
-  "version": "1.3.1",
-  "releaseID": "weekly-upstream-20261213",
+  "version": "1.3.2",
+  "releaseID": "weekly-upstream-20261226",
   "source": {
-    "commit": "3952c6803df060bf4bbf729b0908717f1228a11b",
-    "baseCommit": "3952c6803df060bf4bbf729b0908717f1228a11b",
+    "commit": "de4bb67254b318779294899983b4e5a98763f260",
+    "baseCommit": "de4bb67254b318779294899983b4e5a98763f260",
     "workingTree": false,
-    "inputsSHA256": "f7b6b85f01b82b790b836c46ecfdfcb546ac740f0ac3cef007baba4143dfd606"
+    "inputsSHA256": "424cac97e85355c293be45c1bcdd3ef6a08b370de9a384694957c29e7a03ae53"
   },
   "dependencies": [
     {
       "package": "swift-ai-core",
-      "from": "1.9.0"
+      "from": "2.0.0"
     }
   ],
   "changes": [
     {
-      "id": "weekly-upstream-20261213",
-      "notes": "Refresh the @ai-sdk/fal request identity to 3.0.95.",
-      "compatibility": "The version in the provider User-Agent changes. The request body and public API are unchanged."
+      "id": "weekly-upstream-20261226",
+      "notes": "Preserve non-JSON queue error messages.",
+      "compatibility": "Empty error bodies use HTTP status text. Requires SwiftAI core 2.0.0."
     }
   ],
   "canonicalDirectory": "Packages/swift-ai-fal",
   "upstream": [
     {
       "name": "@ai-sdk/fal",
-      "reviewedVersion": "3.0.95",
+      "reviewedVersion": "3.0.102",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.fal`, `FalMediaProviderTests.swift`, `FalProviderTests.swift`; 2026-12-13 delta: Docs/Archive/WeeklyUpstreamAudit20261213.json",
+      "evidence": "Packages/swift-ai-fal/Porting/map.json and the package test suite. Matching-release comparison for 3.0.95 to 3.0.102.",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-sdBQCe9lwqBd5t0J2z+h1zc5ZDIGlm7fJRR00PHgs2KcoQbk/e90rV2MDlRt/TOAEq79QQE1zzgoP5S+7iDBtg==",
-      "sourceRef": "npm:@ai-sdk/fal@3.0.95",
-      "testRef": "2c6308e770ace7cbce9d83e953e123571b5119ba",
+      "archiveIntegrity": "sha512-XMpoBaIHS273S7p/jD+dRWPiQ6XiAtzvnyWnFRVvO4Ps6tlwXceW+tgBWa5yaJZADj+IDScEqHkNZGBm3un6tw==",
+      "sourceRef": "npm:@ai-sdk/fal@3.0.102",
+      "testRef": "a57710c493348f2f5f67140938910ea2d23fbfee",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "ImageModelV4",
@@ -41,7 +41,7 @@
         "TranscriptionModelV4",
         "VideoModelV4"
       ],
-      "contractReview": "Published JavaScript is identical after normalizing the package version. Refresh the @ai-sdk/fal request identity to 3.0.95."
+      "contractReview": "Preserve queue error text for non-JSON response bodies and use status text for empty responses."
     }
   ],
   "note": "Independent port. Imported test refs and contract review gaps retain their original status; export is not new upstream parity proof.",
@@ -72,11 +72,11 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-fal/Sources/SwiftAIFal/FalMediaModels.swift",
-      "sha256": "8321448b7da7a6f65382ed9314950f3f6a7008e68ed78ef53db83f4aae21f230"
+      "sha256": "6378ce94da41ad2e9d7ad2380908f5e36ad020b8cb5c286faec60a0a6e1e3455"
     },
     {
       "canonicalPath": "Packages/swift-ai-fal/Sources/SwiftAIFal/FalProvider.swift",
-      "sha256": "5cbcb19227ce1682308a8f5cd4c227e9d41f6fafbcdde07057ff0436d43bfbc1"
+      "sha256": "36223f4b55987eddea0f67e29d1b8f2bb18a30843428a4d5fedd0369863d4263"
     },
     {
       "canonicalPath": "Packages/swift-ai-fal/Sources/SwiftAIFal/ImageInputCapabilities.swift",
@@ -88,7 +88,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-fal/Tests/SwiftAIFalTests/FalMediaProviderTests.swift",
-      "sha256": "376c021f24a35434875fe9594e15ff1d789887d8eb3f7a4ac8fb89f62e919202"
+      "sha256": "c2f837b77f6aceea770ca26ff90580a5a140918e69a88eb89915f558e3fc5666"
     },
     {
       "canonicalPath": "Packages/swift-ai-fal/Tests/SwiftAIFalTests/FalProviderTests.swift",
@@ -96,7 +96,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-fal/Tests/SwiftAIFalTests/FalUpstreamParityTests.swift",
-      "sha256": "c5b787a63197479653918a1dba48808afe2ec7ed3add50299a651354f2f5d126"
+      "sha256": "4c16350f1926e0ac82bfc88d2b323ff0769759d37c93e4b205647832ead30750"
     },
     {
       "canonicalPath": "Packages/swift-ai-fal/Tests/SwiftAIFalTests/FixtureDownloadTransport.swift",
